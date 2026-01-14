@@ -93,7 +93,7 @@ margin-bottom: 30px;
   max-width: 585px;
   vertical-align: middle;
 }
-#about{
+#about,#skills,#resume{
   padding-top: 130px;
 }
 .about-container{
@@ -168,3 +168,14 @@ margin-bottom: 30px;
     color:#757575;
     line-height: 28px;
   }
+  #resume .resume-container{
+    width:71%;
+    max-width:1600px;
+    margin:113px auto 0;
+ 
+  }
+  .education, .experience{
+    display: flex;
+  }
+
+ 
